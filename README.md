@@ -25,8 +25,12 @@ Prefer GitHub? Click **Use this template**, clone your new repository, and run `
 [plocks](https://plocks.dev) is an open-source UI component library for [React Native](https://reactnative.dev). You write your screens once and they run on iOS, Android, and the web, with light and dark themes and accessibility built in.
 
 - [Browse 100+ UI components](https://plocks.dev/components) with live demos, from buttons and forms to navigation and overlays
-- [Explore 24 chart types](https://plocks.dev/charts) you can add with `@plocks/charts`
+- [Explore the chart catalog](https://plocks.dev/charts) you can add with `@plocks/charts`
 - [See example screens](https://plocks.dev/examples) such as a dashboard, a login form, and a settings page
 - [Read the getting started guide](https://plocks.dev/getting-started) for installation steps and the other starter templates
 
 Have a question or an idea? Come say hi on [Discord](https://discord.gg/kbHjwzgXbc), or star the project on [GitHub](https://github.com/platform-blocks/plocks).
+
+## Optional features
+
+This starter installs only the core UI peers and Expo's web runtime. Built-in icons ship with `@plocks/ui`. Add integrations when you need them, for example `npx expo install expo-haptics` for haptic feedback, or `npm install @plocks/charts` for charts. `PlocksProvider` already supplies safe-area handling.
